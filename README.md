@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Codat is a unified API platform focused on SMB financial data, connecting to 30+ accounting, ERP, banking, and payment platforms.
+Codat provides a unified API platform that enables businesses to access and integrate financial data from accounting, ERP, banking, and payment systems. It powers fintech applications, commercial banking advisory services, and offers data aggregation, analytics, and automation for SMBs and enterprises alike, supporting a wide range of use cases across spend insights, bill pay, and cash flow management.
 
-**Areas:** Unified API · Accounting · Integration
+**Areas:** Unified API · Accounting · Integration · Financial Data · Banking · Payments
 
 ## Codat on APIs.io
 
 Everything profiled for Codat is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/codat/](https://apis.io/providers/codat/)** — or go straight to one of the APIs or properties below.
 
-### APIs (40)
+### APIs (90)
 
 - [Codat Sync for Expenses API](https://apis.io/apis/codat/sync-for-expenses-api/) — The Codat Sync for Expenses API enables corporate card and expense management platforms to provide high-quality integrations with multiple accounting…
 - [Codat Bill Pay API](https://apis.io/apis/codat/sync-for-payables-api/) — The Codat Bill Pay API (Sync for Payables) enables neobanks, expense management providers, and B2B payment platforms to automate customers' accounts payable…
@@ -89,7 +89,6 @@ Everything profiled for Codat is published on APIs.io rather than in this reposi
 - [Codat Company info API](https://apis.io/apis/codat/codat-company-info-api/) — View company information fetched from the source platform.
 - [Codat Company information API](https://apis.io/apis/codat/codat-company-information-api/) — Get detailed information about a company from the underlying accounting software.
 - [Codat Connection management API](https://apis.io/apis/codat/codat-connection-management-api/) — Configure UI and retrieve access tokens for authentication used by **Connections SDK**.
-- [Codat Connections API](https://apis.io/apis/codat/codat-connections-api/) — Create new and manage existing data connections for a company.
 - [Codat Custom data type API](https://apis.io/apis/codat/codat-custom-data-type-api/) — Configure and pull additional data types that are not included in Codat's standardized data model.
 - [Codat Data integrity API](https://apis.io/apis/codat/codat-data-integrity-api/) — Match mutable accounting data with immutable banking data to increase confidence in financial data.
 - [Codat Excel reports API](https://apis.io/apis/codat/codat-excel-reports-api/) — Download reports in Excel format.
@@ -109,21 +108,72 @@ Everything profiled for Codat is published on APIs.io rather than in this reposi
 - [Codat Settings API](https://apis.io/apis/codat/codat-settings-api/) — Manage company profile configuration, sync settings, and API keys.
 - [Codat Source accounts API](https://apis.io/apis/codat/codat-source-accounts-api/) — Provide and manage lists of source bank accounts.
 - [Codat Supplemental data API](https://apis.io/apis/codat/codat-supplemental-data-api/) — Configure and pull additional data you can include in Codat's standard data types.
-- [Codat Transactions API](https://apis.io/apis/codat/codat-transactions-api/) — Create new bank account transactions for a company's connections, and see previous operations.
 - [Codat Webhooks API](https://apis.io/apis/codat/codat-webhooks-api/) — Create and manage webhooks that listen to Codat's events.
-- [Codat Bank Feeds API](https://apis.io/apis/codat/codat-bank-feeds-api/) — The Bank Feeds API from Codat — 0 operation(s) for bank feeds.
-- [Codat Lending API](https://apis.io/apis/codat/codat-lending-api/) — The Lending API from Codat — 0 operation(s) for lending.
-- [Codat Platform API](https://apis.io/apis/codat/codat-platform-api-api/) — The Platform API API from Codat — 0 operation(s) for platform api.
+- [Codat Accounts API](https://apis.io/apis/codat/codat-accounts-api/) — The Accounts API from Codat, for accounts.
+- [Codat Account Transactions API](https://apis.io/apis/codat/codat-accounttransactions-api/) — The AccountTransactions API from Codat, for accounttransactions.
+- [Codat Assess API](https://apis.io/apis/codat/codat-assess-api/) — The Assess API from Codat, for assess.
+- [Codat Banking Account Balances API](https://apis.io/apis/codat/codat-bankingaccountbalances-api/) — The BankingAccountBalances API from Codat, for bankingaccountbalances.
+- [Codat Banking Accounts API](https://apis.io/apis/codat/codat-bankingaccounts-api/) — The BankingAccounts API from Codat, for bankingaccounts.
+- [Codat Banking Transaction Categories API](https://apis.io/apis/codat/codat-bankingtransactioncategories-api/) — The BankingTransactionCategories API from Codat, for bankingtransactioncategories.
+- [Codat Banking Transactions API](https://apis.io/apis/codat/codat-bankingtransactions-api/) — The BankingTransactions API from Codat, for bankingtransactions.
+- [Codat Bill Credit Notes API](https://apis.io/apis/codat/codat-billcreditnotes-api/) — The BillCreditNotes API from Codat, for billcreditnotes.
+- [Codat Bill Payments API](https://apis.io/apis/codat/codat-billpayments-api/) — The BillPayments API from Codat, for billpayments.
+- [Codat Bills API](https://apis.io/apis/codat/codat-bills-api/) — The Bills API from Codat, for bills.
+- [Codat Commerce Customers API](https://apis.io/apis/codat/codat-commercecustomers-api/) — The CommerceCustomers API from Codat, for commercecustomers.
+- [Codat Commerce Disputes API](https://apis.io/apis/codat/codat-commercedisputes-api/) — The CommerceDisputes API from Codat, for commercedisputes.
+- [Codat Commerce Info API](https://apis.io/apis/codat/codat-commerceinfo-api/) — The CommerceInfo API from Codat, for commerceinfo.
+- [Codat Commerce Locations API](https://apis.io/apis/codat/codat-commercelocations-api/) — The CommerceLocations API from Codat, for commercelocations.
+- [Codat Commerce Orders API](https://apis.io/apis/codat/codat-commerceorders-api/) — The CommerceOrders API from Codat, for commerceorders.
+- [Codat Commerce Payment Methods API](https://apis.io/apis/codat/codat-commercepaymentmethods-api/) — The CommercePaymentMethods API from Codat, for commercepaymentmethods.
+- [Codat Commerce Payments API](https://apis.io/apis/codat/codat-commercepayments-api/) — The CommercePayments API from Codat, for commercepayments.
+- [Codat Commerce Product Categories API](https://apis.io/apis/codat/codat-commerceproductcategories-api/) — The CommerceProductCategories API from Codat, for commerceproductcategories.
+- [Codat Commerce Products API](https://apis.io/apis/codat/codat-commerceproducts-api/) — The CommerceProducts API from Codat, for commerceproducts.
+- [Codat Commerce Transactions API](https://apis.io/apis/codat/codat-commercetransactions-api/) — The CommerceTransactions API from Codat, for commercetransactions.
+- [Codat Connection API](https://apis.io/apis/codat/codat-connection-api/) — The Connection API from Codat, for connection.
+- [Codat Credit Notes API](https://apis.io/apis/codat/codat-creditnotes-api/) — The CreditNotes API from Codat, for creditnotes.
+- [Codat Customers API](https://apis.io/apis/codat/codat-customers-api/) — The Customers API from Codat, for customers.
+- [Codat Data API](https://apis.io/apis/codat/codat-data-api/) — The Data API from Codat, for data.
+- [Codat Dataset Logs API](https://apis.io/apis/codat/codat-datasetlogs-api/) — The DatasetLogs API from Codat, for datasetlogs.
+- [Codat Data Status API](https://apis.io/apis/codat/codat-datastatus-api/) — The DataStatus API from Codat, for datastatus.
+- [Codat Direct Costs API](https://apis.io/apis/codat/codat-directcosts-api/) — The DirectCosts API from Codat, for directcosts.
+- [Codat Direct Incomes API](https://apis.io/apis/codat/codat-directincomes-api/) — The DirectIncomes API from Codat, for directincomes.
+- [Codat Downstream Services Status API](https://apis.io/apis/codat/codat-downstreamservicesstatus-api/) — The DownstreamServicesStatus API from Codat, for downstreamservicesstatus.
+- [Codat Employees API](https://apis.io/apis/codat/codat-employees-api/) — The Employees API from Codat, for employees.
+- [Codat Files API](https://apis.io/apis/codat/codat-files-api/) — The Files API from Codat, for files.
+- [Codat Financials API](https://apis.io/apis/codat/codat-financials-api/) — The Financials API from Codat, for financials.
+- [Codat Info API](https://apis.io/apis/codat/codat-info-api/) — The Info API from Codat, for info.
+- [Codat Invoices API](https://apis.io/apis/codat/codat-invoices-api/) — The Invoices API from Codat, for invoices.
+- [Codat Item Receipts API](https://apis.io/apis/codat/codat-itemreceipts-api/) — The ItemReceipts API from Codat, for itemreceipts.
+- [Codat Items API](https://apis.io/apis/codat/codat-items-api/) — The Items API from Codat, for items.
+- [Codat Journals API](https://apis.io/apis/codat/codat-journals-api/) — The Journals API from Codat, for journals.
+- [Codat Payments API](https://apis.io/apis/codat/codat-payments-api/) — The Payments API from Codat, for payments.
+- [Codat Products API](https://apis.io/apis/codat/codat-products-api/) — The Products API from Codat, for products.
+- [Codat Profile API](https://apis.io/apis/codat/codat-profile-api/) — The Profile API from Codat, for profile.
+- [Codat Push API](https://apis.io/apis/codat/codat-push-api/) — The Push API from Codat, for push.
+- [Codat Reports API](https://apis.io/apis/codat/codat-reports-api/) — The Reports API from Codat, for reports.
+- [Codat Rules API](https://apis.io/apis/codat/codat-rules-api/) — The Rules API from Codat, for rules.
+- [Codat Suppliers API](https://apis.io/apis/codat/codat-suppliers-api/) — The Suppliers API from Codat, for suppliers.
+- [Codat Tax Rates API](https://apis.io/apis/codat/codat-taxrates-api/) — The TaxRates API from Codat, for taxrates.
+- [Codat Tracking Categories API](https://apis.io/apis/codat/codat-trackingcategories-api/) — The TrackingCategories API from Codat, for trackingcategories.
+- [Codat Transfers API](https://apis.io/apis/codat/codat-transfers-api/) — The Transfers API from Codat, for transfers.
+- [Codat Web Jobs Status API](https://apis.io/apis/codat/codat-webjobsstatus-api/) — The WebJobsStatus API from Codat, for webjobsstatus.
+- [Codat Connections API](https://apis.io/apis/codat/codat-connections-api/) — Create new and manage existing data connections for a company.
+- [Codat Data Types API](https://apis.io/apis/codat/codat-data-types-api/) — The Data Types API from Codat — 3 operation(s) for data types.
+- [Codat Journal Entries API](https://apis.io/apis/codat/codat-journal-entries-api/) — The Journal Entries API from Codat — 3 operation(s) for journal entries.
+- [Codat Payment Methods API](https://apis.io/apis/codat/codat-payment-methods-api/) — The Payment Methods API from Codat — 2 operation(s) for payment methods.
+- [Codat Purchase Orders API](https://apis.io/apis/codat/codat-purchase-orders-api/) — The Purchase Orders API from Codat — 8 operation(s) for purchase orders.
+- [Codat Sales Orders API](https://apis.io/apis/codat/codat-sales-orders-api/) — The Sales Orders API from Codat — 2 operation(s) for sales orders.
+- [Codat Transactions API](https://apis.io/apis/codat/codat-transactions-api/) — Create new bank account transactions for a company's connections, and see previous operations.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/codat/](https://apis.io/graphqls/codat/codat-graphql/)
+- [Codat Webhooks](https://apis.io/asyncapis/codat/codat-webhooks/)
 
 #### Agentic access (1)
 
@@ -131,42 +181,48 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Codat Agentic Access](https://apis.io/agentic-access/codat/codat-agentic-access/)
 
-#### JSON Schema (184)
+#### JSON Schema (383)
 
 The data models the API reads and writes.
 
 - [Account categories updated webhook](https://apis.io/schemas/codat/codat-accountcategoriesupdatedwebhook/)
-- [Accounting: Account](https://apis.io/schemas/codat/codat-accountingaccount/)
-- [Accounting: Accounts](https://apis.io/schemas/codat/codat-accountingaccounts/)
-- [Accounting: Account transaction](https://apis.io/schemas/codat/codat-accountingaccounttransaction/)
-- [Accounting: Account transactions](https://apis.io/schemas/codat/codat-accountingaccounttransactions/)
-- [Accounting: Address](https://apis.io/schemas/codat/codat-accountingaddress/)
-- [Accounting: Aged creditors report](https://apis.io/schemas/codat/codat-accountingagedcreditorreport/)
-- [Accounting: Aged debtors report](https://apis.io/schemas/codat/codat-accountingageddebtorreport/)
-- [Accounting: Attachment](https://apis.io/schemas/codat/codat-accountingattachment/)
-- [Accounting: Balance sheet](https://apis.io/schemas/codat/codat-accountingbalancesheet/)
-- [Accounting: Bank account](https://apis.io/schemas/codat/codat-accountingbankaccount/)
-- [Accounting: Bank accounts](https://apis.io/schemas/codat/codat-accountingbankaccounts/)
-- [Bank Account Type](https://apis.io/schemas/codat/codat-accountingbankaccounttype/)
-- [Accounting: Bank account transaction](https://apis.io/schemas/codat/codat-accountingbanktransaction/)
-- [Accounting: Accounting bank transactions](https://apis.io/schemas/codat/codat-accountingbanktransactions/)
-- [Accounting: Bill](https://apis.io/schemas/codat/codat-accountingbill/)
-- [Accounting: Bill credit note](https://apis.io/schemas/codat/codat-accountingbillcreditnote/)
-- [Accounting: Bill credit notes](https://apis.io/schemas/codat/codat-accountingbillcreditnotes/)
-- [Accounting: Bill payment](https://apis.io/schemas/codat/codat-accountingbillpayment/)
-- [Accounting: Bill payments](https://apis.io/schemas/codat/codat-accountingbillpayments/)
-- [Accounting: Bills](https://apis.io/schemas/codat/codat-accountingbills/)
-- [Accounting: Cash flow statement](https://apis.io/schemas/codat/codat-accountingcashflowstatement/)
-- [Accounting: Company information](https://apis.io/schemas/codat/codat-accountingcompanyinfo/)
-- [Accounting: Create account response](https://apis.io/schemas/codat/codat-accountingcreateaccountresponse/)
-- [Accounting: Create bank account response](https://apis.io/schemas/codat/codat-accountingcreatebankaccountresponse/)
-- …and 159 more published on APIs.io
+- [Accounting: Account](https://apis.io/schemas/codat/codat-accounting-account/)
+- [Accounting: Account transaction](https://apis.io/schemas/codat/codat-accounting-account-transaction/)
+- [Accounting: Accounts](https://apis.io/schemas/codat/codat-accounting-accounts/)
+- [Accounting: Aged creditors report](https://apis.io/schemas/codat/codat-accounting-aged-creditor-report/)
+- [Accounting: Aged debtors report](https://apis.io/schemas/codat/codat-accounting-aged-debtor-report/)
+- [Accounting: Attachment](https://apis.io/schemas/codat/codat-accounting-attachment/)
+- [Accounting: Balance sheet](https://apis.io/schemas/codat/codat-accounting-balance-sheet/)
+- [Accounting: Bank account](https://apis.io/schemas/codat/codat-accounting-bank-account/)
+- [Accounting: Bank accounts](https://apis.io/schemas/codat/codat-accounting-bank-accounts/)
+- [Accounting: Accounting bank transactions](https://apis.io/schemas/codat/codat-accounting-bank-transactions/)
+- [Accounting: Bill](https://apis.io/schemas/codat/codat-accounting-bill/)
+- [Accounting: Bill credit note](https://apis.io/schemas/codat/codat-accounting-bill-credit-note/)
+- [Accounting: Bill payment](https://apis.io/schemas/codat/codat-accounting-bill-payment/)
+- [Accounting: Cash flow statement](https://apis.io/schemas/codat/codat-accounting-cash-flow-statement/)
+- [Accounting: Company information](https://apis.io/schemas/codat/codat-accounting-company-info/)
+- [Accounting: Credit note](https://apis.io/schemas/codat/codat-accounting-credit-note/)
+- [Accounting: Direct cost](https://apis.io/schemas/codat/codat-accounting-direct-cost/)
+- [Accounting: Direct income](https://apis.io/schemas/codat/codat-accounting-direct-income/)
+- [Accounting: Invoice](https://apis.io/schemas/codat/codat-accounting-invoice/)
+- [Accounting: Journal](https://apis.io/schemas/codat/codat-accounting-journal/)
+- [Accounting: Journal entry](https://apis.io/schemas/codat/codat-accounting-journal-entry/)
+- [Accounting: Payment](https://apis.io/schemas/codat/codat-accounting-payment/)
+- [Accounting: Profit and loss report](https://apis.io/schemas/codat/codat-accounting-profit-and-loss-report/)
+- [Accounting: Supplier](https://apis.io/schemas/codat/codat-accounting-supplier/)
+- …and 358 more published on APIs.io
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Codat Structure](https://apis.io/json-structure/codat/codat-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Codat Context](https://apis.io/jsonld/codat/codat-context/)
 
 #### Vocabulary (1)
 
@@ -236,11 +292,12 @@ Postman and Open Collection request collections.
 - [Bank Feeds Account mapping Managed bank feeds API](https://apis.io/collections/codat/open-codat-managed-bank-feeds-api/)
 - …and 10 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Codat — jsonschema rules](https://apis.io/rules/codat/codat-jsonschema-spectral-rules/)
+- [Codat API Rules](https://apis.io/rules/codat/codat-rules/)
 
 #### Security (2)
 
@@ -248,6 +305,12 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Codat Authentication](https://apis.io/security/codat/codat-authentication/)
 - [Codat Domain Security](https://apis.io/security/codat/codat-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Codat Scopes](https://apis.io/scopes/codat/codat-scopes/)
 
 #### Plans and pricing (1)
 
@@ -271,28 +334,32 @@ What the API costs to run, by operation.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.codat.io/)
+- [Website](https://codat.io/)
 - [Documentation](https://docs.codat.io/)
 - [Getting started](https://docs.codat.io/get-started/first-steps)
+- [Support](https://help.codat.io/)
 - [Changelog](https://docs.codat.io/updates)
 - [Blog](https://codat.io/blog/)
+- [Security](https://codat.io/security/)
+- [Trust centre](https://trust.codat.io/)
+- [Privacy policy](https://codat.io/privacy-policy/)
 - [GitHub](https://github.com/codatio)
 - [Status](https://status.codat.io)
 
 ## API Evangelist rating
 
-**Kin Score 42.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 51.8 |
-| Contract quality | 55.8 |
+| Contract quality | 64.6 |
 | Contract governance | 9.8 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 69.0 |
-| Access clarity | 18.4 |
+| Access clarity | 21.3 |
 
-**Agent readiness 37.3** — agent-ready
+**Agent readiness 51.6** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -300,25 +367,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | verified |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/codat/](https://apis.io/providers/codat/).
 
